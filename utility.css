@@ -1,0 +1,21 @@
+.invert{
+    filter: invert(1);
+    cursor: pointer;
+}
+.border{
+    border: 2px solid red;
+}
+
+
+.flex{
+    display: flex;
+    gap:10px
+}
+
+.justifycontent{
+    justify-content: center;
+}
+.alignitems{
+    align-items: center;
+}
+
